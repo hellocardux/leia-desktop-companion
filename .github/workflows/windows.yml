@@ -1,0 +1,24 @@
+name: Windows build
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build Windows x64
+        shell: powershell
+        run: .\build.ps1
+      - name: Test animation engine and settings
+        shell: powershell
+        run: |
+          $report = Join-Path $PWD 'dist\test-report.txt'
+          $test = Start-Process .\dist\Leia\Leia.exe -ArgumentList '--self-test-headless', ('"' + $report + '"') -Wait -PassThru
+          Get-Content -Encoding UTF8 -LiteralPath $report
+          exit $test.ExitCode

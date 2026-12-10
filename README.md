@@ -2,7 +2,7 @@
 
 <img src="Assets/ritratto.png" width="112" alt="Leia in pixel art">
 
-Leia è una gatta soriana in pixel art che vive lungo il bordo della barra delle applicazioni. Cammina, dorme, si pulisce, osserva il puntatore e ogni tanto si concede una corsa o un agguato.
+Una compagna da desktop in pixel art per Windows, ispirata alla mia Leia, una gatta europea tigrata. Vive lungo il bordo della barra delle applicazioni, dove cammina, dorme, si pulisce, osserva il puntatore e ogni tanto si concede una corsa o un agguato.
 
 ## Avvio portable
 

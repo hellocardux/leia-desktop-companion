@@ -1,0 +1,2243 @@
+{
+  "cellWidth": 188,
+  "cellHeight": 152,
+  "nominalHeight": 104,
+  "cels": {
+    "loaf1": [
+      0,
+      0
+    ],
+    "loaf2": [
+      188,
+      0
+    ],
+    "loaf3": [
+      376,
+      0
+    ],
+    "loaf4": [
+      564,
+      0
+    ],
+    "loaf5": [
+      752,
+      0
+    ],
+    "loaf6": [
+      940,
+      0
+    ],
+    "loaf7": [
+      1128,
+      0
+    ],
+    "loaf8": [
+      1316,
+      0
+    ],
+    "walk1": [
+      1504,
+      0
+    ],
+    "walk2": [
+      0,
+      152
+    ],
+    "walk3": [
+      188,
+      152
+    ],
+    "walk4": [
+      376,
+      152
+    ],
+    "walk5": [
+      564,
+      152
+    ],
+    "walk6": [
+      752,
+      152
+    ],
+    "run1": [
+      940,
+      152
+    ],
+    "run2": [
+      1128,
+      152
+    ],
+    "run3": [
+      1316,
+      152
+    ],
+    "run4": [
+      1504,
+      152
+    ],
+    "run5": [
+      0,
+      304
+    ],
+    "run6": [
+      188,
+      304
+    ],
+    "run7": [
+      376,
+      304
+    ],
+    "sit1": [
+      564,
+      304
+    ],
+    "sit2": [
+      752,
+      304
+    ],
+    "sit3": [
+      940,
+      304
+    ],
+    "sit4": [
+      1128,
+      304
+    ],
+    "sit5": [
+      1316,
+      304
+    ],
+    "sit6": [
+      1504,
+      304
+    ],
+    "sit7": [
+      0,
+      456
+    ],
+    "sit8": [
+      188,
+      456
+    ],
+    "sleep1": [
+      376,
+      456
+    ],
+    "sleep2": [
+      564,
+      456
+    ],
+    "sleep3": [
+      752,
+      456
+    ],
+    "sleep4": [
+      940,
+      456
+    ],
+    "sleep5": [
+      1128,
+      456
+    ],
+    "sleep6": [
+      1316,
+      456
+    ],
+    "sleep7": [
+      1504,
+      456
+    ],
+    "jump1": [
+      0,
+      608
+    ],
+    "jump2": [
+      188,
+      608
+    ],
+    "jump3": [
+      376,
+      608
+    ],
+    "jump4": [
+      564,
+      608
+    ],
+    "jump5": [
+      752,
+      608
+    ],
+    "jump6": [
+      940,
+      608
+    ],
+    "jump7": [
+      1128,
+      608
+    ],
+    "jump8": [
+      1316,
+      608
+    ],
+    "play1": [
+      1504,
+      608
+    ],
+    "play2": [
+      0,
+      760
+    ],
+    "play3": [
+      188,
+      760
+    ],
+    "play4": [
+      376,
+      760
+    ],
+    "play5": [
+      564,
+      760
+    ],
+    "play6": [
+      752,
+      760
+    ],
+    "play7": [
+      940,
+      760
+    ],
+    "stretch1": [
+      1128,
+      760
+    ],
+    "stretch2": [
+      1316,
+      760
+    ],
+    "stretch3": [
+      1504,
+      760
+    ],
+    "stretch4": [
+      0,
+      912
+    ],
+    "stretch5": [
+      188,
+      912
+    ],
+    "stretch6": [
+      376,
+      912
+    ],
+    "stretch7": [
+      564,
+      912
+    ],
+    "stretch8": [
+      752,
+      912
+    ],
+    "groom1": [
+      940,
+      912
+    ],
+    "groom2": [
+      1128,
+      912
+    ],
+    "groom3": [
+      1316,
+      912
+    ],
+    "groom4": [
+      1504,
+      912
+    ],
+    "groom5": [
+      0,
+      1064
+    ],
+    "groom6": [
+      188,
+      1064
+    ],
+    "groom7": [
+      376,
+      1064
+    ],
+    "groom8": [
+      564,
+      1064
+    ],
+    "yawn1": [
+      752,
+      1064
+    ],
+    "annoyed1": [
+      940,
+      1064
+    ],
+    "belly1": [
+      1128,
+      1064
+    ],
+    "belly2": [
+      1316,
+      1064
+    ],
+    "knead1": [
+      1504,
+      1064
+    ],
+    "knead2": [
+      0,
+      1216
+    ]
+  },
+  "animations": {
+    "idle": {
+      "direction": "Right",
+      "loop": true,
+      "transitions": [
+        "walk",
+        "run",
+        "play",
+        "stretch",
+        "jump",
+        "pounce",
+        "groom",
+        "sit",
+        "watch",
+        "sleepIn",
+        "tail",
+        "knead",
+        "bellyIn",
+        "meow",
+        "party",
+        "annoyed",
+        "rise",
+        "settle",
+        "idle",
+        "affection",
+        "stand"
+      ],
+      "frames": [
+        {
+          "cel": "loaf1",
+          "durationMs": 1800,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "loaf2",
+          "durationMs": 1450,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "loaf3",
+          "durationMs": 85,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "loaf4",
+          "durationMs": 90,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "loaf2",
+          "durationMs": 1600,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "loaf5",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "loaf6",
+          "durationMs": 155,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "loaf2",
+          "durationMs": 1800,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "loaf7",
+          "durationMs": 180,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "loaf8",
+          "durationMs": 180,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "loaf2",
+          "durationMs": 1600,
+          "anchor": [
+            94,
+            135
+          ]
+        }
+      ]
+    },
+    "walk": {
+      "direction": "Left",
+      "loop": true,
+      "transitions": [
+        "walk",
+        "run",
+        "play",
+        "stretch",
+        "jump",
+        "pounce",
+        "groom",
+        "sit",
+        "watch",
+        "sleepIn",
+        "tail",
+        "knead",
+        "bellyIn",
+        "meow",
+        "party",
+        "annoyed",
+        "rise",
+        "settle",
+        "idle",
+        "affection",
+        "stand"
+      ],
+      "frames": [
+        {
+          "cel": "walk1",
+          "durationMs": 105,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "walk2",
+          "durationMs": 105,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "walk3",
+          "durationMs": 105,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "walk4",
+          "durationMs": 105,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "walk5",
+          "durationMs": 105,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "walk6",
+          "durationMs": 105,
+          "anchor": [
+            94,
+            135
+          ]
+        }
+      ]
+    },
+    "run": {
+      "direction": "Left",
+      "loop": true,
+      "transitions": [
+        "walk",
+        "run",
+        "play",
+        "stretch",
+        "jump",
+        "pounce",
+        "groom",
+        "sit",
+        "watch",
+        "sleepIn",
+        "tail",
+        "knead",
+        "bellyIn",
+        "meow",
+        "party",
+        "annoyed",
+        "rise",
+        "settle",
+        "idle",
+        "affection",
+        "stand"
+      ],
+      "frames": [
+        {
+          "cel": "run1",
+          "durationMs": 70,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "run2",
+          "durationMs": 70,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "run3",
+          "durationMs": 70,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "run4",
+          "durationMs": 70,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "run5",
+          "durationMs": 70,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "run6",
+          "durationMs": 70,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "run7",
+          "durationMs": 70,
+          "anchor": [
+            94,
+            135
+          ]
+        }
+      ]
+    },
+    "sit": {
+      "direction": "Left",
+      "loop": false,
+      "transitions": [
+        "seated",
+        "idle",
+        "watch",
+        "affection",
+        "annoyed",
+        "stand"
+      ],
+      "frames": [
+        {
+          "cel": "sit1",
+          "durationMs": 115,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "sit2",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "sit3",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "sit4",
+          "durationMs": 135,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "sit5",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        }
+      ]
+    },
+    "seated": {
+      "direction": "Left",
+      "loop": true,
+      "transitions": [
+        "walk",
+        "run",
+        "play",
+        "stretch",
+        "jump",
+        "pounce",
+        "groom",
+        "sit",
+        "watch",
+        "sleepIn",
+        "tail",
+        "knead",
+        "bellyIn",
+        "meow",
+        "party",
+        "annoyed",
+        "rise",
+        "settle",
+        "idle",
+        "affection",
+        "stand"
+      ],
+      "frames": [
+        {
+          "cel": "sit5",
+          "durationMs": 2100,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "sit6",
+          "durationMs": 95,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "sit5",
+          "durationMs": 1700,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "sit7",
+          "durationMs": 2200,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "sit8",
+          "durationMs": 95,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "sit7",
+          "durationMs": 1300,
+          "anchor": [
+            94,
+            135
+          ]
+        }
+      ]
+    },
+    "stand": {
+      "direction": "Left",
+      "loop": false,
+      "transitions": [
+        "walk",
+        "run",
+        "play",
+        "stretch",
+        "jump",
+        "pounce",
+        "groom",
+        "sit",
+        "watch",
+        "sleepIn",
+        "tail",
+        "knead",
+        "bellyIn",
+        "meow",
+        "party",
+        "annoyed",
+        "rise",
+        "settle",
+        "idle",
+        "affection",
+        "stand"
+      ],
+      "frames": [
+        {
+          "cel": "sit5",
+          "durationMs": 110,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "sit4",
+          "durationMs": 110,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "sit3",
+          "durationMs": 115,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "sit2",
+          "durationMs": 100,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "sit1",
+          "durationMs": 95,
+          "anchor": [
+            94,
+            135
+          ]
+        }
+      ]
+    },
+    "sleepIn": {
+      "direction": "Left",
+      "loop": false,
+      "transitions": [
+        "sleep",
+        "wake",
+        "affection",
+        "annoyed",
+        "stand",
+        "idle"
+      ],
+      "frames": [
+        {
+          "cel": "sleep1",
+          "durationMs": 95,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "sleep2",
+          "durationMs": 150,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "sleep3",
+          "durationMs": 155,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "sleep4",
+          "durationMs": 175,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "sleep5",
+          "durationMs": 165,
+          "anchor": [
+            94,
+            135
+          ]
+        }
+      ]
+    },
+    "sleep": {
+      "direction": "Left",
+      "loop": true,
+      "transitions": [
+        "wake",
+        "bellyIn",
+        "affection",
+        "annoyed",
+        "stand",
+        "idle"
+      ],
+      "frames": [
+        {
+          "cel": "sleep5",
+          "durationMs": 1400,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "sleep6",
+          "durationMs": 950,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "sleep7",
+          "durationMs": 1250,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "sleep6",
+          "durationMs": 950,
+          "anchor": [
+            94,
+            135
+          ]
+        }
+      ]
+    },
+    "rise": {
+      "direction": "Left",
+      "loop": false,
+      "transitions": [
+        "walk",
+        "run",
+        "play",
+        "stretch",
+        "jump",
+        "pounce",
+        "groom",
+        "sit",
+        "watch",
+        "sleepIn",
+        "tail",
+        "knead",
+        "bellyIn",
+        "meow",
+        "party",
+        "annoyed",
+        "rise",
+        "settle",
+        "idle",
+        "affection",
+        "stand"
+      ],
+      "frames": [
+        {
+          "cel": "sleep3",
+          "durationMs": 110,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "sleep2",
+          "durationMs": 95,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "sleep1",
+          "durationMs": 85,
+          "anchor": [
+            94,
+            135
+          ]
+        }
+      ]
+    },
+    "settle": {
+      "direction": "Left",
+      "loop": false,
+      "transitions": [
+        "idle",
+        "affection",
+        "annoyed",
+        "stand"
+      ],
+      "frames": [
+        {
+          "cel": "sleep1",
+          "durationMs": 90,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "sleep2",
+          "durationMs": 100,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "sleep3",
+          "durationMs": 115,
+          "anchor": [
+            94,
+            135
+          ]
+        }
+      ]
+    },
+    "wake": {
+      "direction": "Left",
+      "loop": false,
+      "transitions": [
+        "yawn",
+        "stretch",
+        "idle",
+        "affection",
+        "annoyed",
+        "stand"
+      ],
+      "frames": [
+        {
+          "cel": "sleep7",
+          "durationMs": 130,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "sleep5",
+          "durationMs": 155,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "sleep4",
+          "durationMs": 165,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "sleep3",
+          "durationMs": 155,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "sleep2",
+          "durationMs": 140,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "sleep1",
+          "durationMs": 110,
+          "anchor": [
+            94,
+            135
+          ]
+        }
+      ]
+    },
+    "yawn": {
+      "direction": "Right",
+      "loop": false,
+      "transitions": [
+        "stretch",
+        "idle",
+        "affection",
+        "annoyed",
+        "stand"
+      ],
+      "frames": [
+        {
+          "cel": "loaf3",
+          "durationMs": 95,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "yawn1",
+          "durationMs": 310,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "loaf3",
+          "durationMs": 95,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "loaf1",
+          "durationMs": 110,
+          "anchor": [
+            94,
+            135
+          ]
+        }
+      ]
+    },
+    "stretch": {
+      "direction": "Right",
+      "loop": false,
+      "transitions": [
+        "walk",
+        "run",
+        "play",
+        "stretch",
+        "jump",
+        "pounce",
+        "groom",
+        "sit",
+        "watch",
+        "sleepIn",
+        "tail",
+        "knead",
+        "bellyIn",
+        "meow",
+        "party",
+        "annoyed",
+        "rise",
+        "settle",
+        "idle",
+        "affection",
+        "stand"
+      ],
+      "frames": [
+        {
+          "cel": "stretch1",
+          "durationMs": 100,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "stretch2",
+          "durationMs": 120,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "stretch3",
+          "durationMs": 115,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "stretch4",
+          "durationMs": 150,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "stretch5",
+          "durationMs": 200,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "stretch6",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "stretch7",
+          "durationMs": 110,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "stretch8",
+          "durationMs": 100,
+          "anchor": [
+            94,
+            135
+          ]
+        }
+      ]
+    },
+    "groom": {
+      "direction": "Right",
+      "loop": false,
+      "transitions": [
+        "walk",
+        "run",
+        "play",
+        "stretch",
+        "jump",
+        "pounce",
+        "groom",
+        "sit",
+        "watch",
+        "sleepIn",
+        "tail",
+        "knead",
+        "bellyIn",
+        "meow",
+        "party",
+        "annoyed",
+        "rise",
+        "settle",
+        "idle",
+        "affection",
+        "stand"
+      ],
+      "frames": [
+        {
+          "cel": "groom1",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "groom2",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "groom3",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "groom4",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "groom5",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "groom4",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "groom6",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "groom2",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "groom7",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "groom8",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        }
+      ]
+    },
+    "play": {
+      "direction": "Right",
+      "loop": false,
+      "transitions": [
+        "walk",
+        "run",
+        "play",
+        "stretch",
+        "jump",
+        "pounce",
+        "groom",
+        "sit",
+        "watch",
+        "sleepIn",
+        "tail",
+        "knead",
+        "bellyIn",
+        "meow",
+        "party",
+        "annoyed",
+        "rise",
+        "settle",
+        "idle",
+        "affection",
+        "stand"
+      ],
+      "frames": [
+        {
+          "cel": "play1",
+          "durationMs": 95,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "play2",
+          "durationMs": 95,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "play3",
+          "durationMs": 95,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "play4",
+          "durationMs": 95,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "play5",
+          "durationMs": 95,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "play4",
+          "durationMs": 95,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "play6",
+          "durationMs": 95,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "play7",
+          "durationMs": 95,
+          "anchor": [
+            94,
+            135
+          ]
+        }
+      ]
+    },
+    "jump": {
+      "direction": "Right",
+      "loop": false,
+      "transitions": [
+        "walk",
+        "run",
+        "play",
+        "stretch",
+        "jump",
+        "pounce",
+        "groom",
+        "sit",
+        "watch",
+        "sleepIn",
+        "tail",
+        "knead",
+        "bellyIn",
+        "meow",
+        "party",
+        "annoyed",
+        "rise",
+        "settle",
+        "idle",
+        "affection",
+        "stand"
+      ],
+      "frames": [
+        {
+          "cel": "jump1",
+          "durationMs": 115,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "jump2",
+          "durationMs": 95,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "jump3",
+          "durationMs": 80,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "jump4",
+          "durationMs": 85,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "jump5",
+          "durationMs": 90,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "jump6",
+          "durationMs": 95,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "jump7",
+          "durationMs": 100,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "jump8",
+          "durationMs": 100,
+          "anchor": [
+            94,
+            135
+          ]
+        }
+      ]
+    },
+    "pounce": {
+      "direction": "Right",
+      "loop": false,
+      "transitions": [
+        "walk",
+        "run",
+        "play",
+        "stretch",
+        "jump",
+        "pounce",
+        "groom",
+        "sit",
+        "watch",
+        "sleepIn",
+        "tail",
+        "knead",
+        "bellyIn",
+        "meow",
+        "party",
+        "annoyed",
+        "rise",
+        "settle",
+        "idle",
+        "affection",
+        "stand"
+      ],
+      "frames": [
+        {
+          "cel": "jump1",
+          "durationMs": 115,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "jump2",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "jump2",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "jump3",
+          "durationMs": 70,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "jump4",
+          "durationMs": 70,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "jump5",
+          "durationMs": 75,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "jump6",
+          "durationMs": 90,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "jump7",
+          "durationMs": 110,
+          "anchor": [
+            94,
+            135
+          ]
+        }
+      ]
+    },
+    "watch": {
+      "direction": "Right",
+      "loop": true,
+      "transitions": [
+        "walk",
+        "run",
+        "play",
+        "stretch",
+        "jump",
+        "pounce",
+        "groom",
+        "sit",
+        "watch",
+        "sleepIn",
+        "tail",
+        "knead",
+        "bellyIn",
+        "meow",
+        "party",
+        "annoyed",
+        "rise",
+        "settle",
+        "idle",
+        "affection",
+        "stand"
+      ],
+      "frames": [
+        {
+          "cel": "play1",
+          "durationMs": 640,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "play7",
+          "durationMs": 170,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "play1",
+          "durationMs": 700,
+          "anchor": [
+            94,
+            135
+          ]
+        }
+      ]
+    },
+    "affection": {
+      "direction": "Right",
+      "loop": false,
+      "transitions": [
+        "walk",
+        "run",
+        "play",
+        "stretch",
+        "jump",
+        "pounce",
+        "groom",
+        "sit",
+        "watch",
+        "sleepIn",
+        "tail",
+        "knead",
+        "bellyIn",
+        "meow",
+        "party",
+        "annoyed",
+        "rise",
+        "settle",
+        "idle",
+        "affection",
+        "stand"
+      ],
+      "frames": [
+        {
+          "cel": "loaf1",
+          "durationMs": 140,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "loaf3",
+          "durationMs": 145,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "loaf4",
+          "durationMs": 185,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "loaf2",
+          "durationMs": 170,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "loaf3",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "loaf2",
+          "durationMs": 190,
+          "anchor": [
+            94,
+            135
+          ]
+        }
+      ]
+    },
+    "annoyed": {
+      "direction": "Right",
+      "loop": false,
+      "transitions": [
+        "walk",
+        "run",
+        "play",
+        "stretch",
+        "jump",
+        "pounce",
+        "groom",
+        "sit",
+        "watch",
+        "sleepIn",
+        "tail",
+        "knead",
+        "bellyIn",
+        "meow",
+        "party",
+        "annoyed",
+        "rise",
+        "settle",
+        "idle",
+        "affection",
+        "stand"
+      ],
+      "frames": [
+        {
+          "cel": "loaf1",
+          "durationMs": 130,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "annoyed1",
+          "durationMs": 240,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "loaf7",
+          "durationMs": 155,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "annoyed1",
+          "durationMs": 250,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "loaf5",
+          "durationMs": 135,
+          "anchor": [
+            94,
+            135
+          ]
+        }
+      ]
+    },
+    "tail": {
+      "direction": "Right",
+      "loop": false,
+      "transitions": [
+        "walk",
+        "run",
+        "play",
+        "stretch",
+        "jump",
+        "pounce",
+        "groom",
+        "sit",
+        "watch",
+        "sleepIn",
+        "tail",
+        "knead",
+        "bellyIn",
+        "meow",
+        "party",
+        "annoyed",
+        "rise",
+        "settle",
+        "idle",
+        "affection",
+        "stand"
+      ],
+      "frames": [
+        {
+          "cel": "stretch8",
+          "durationMs": 120,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "stretch6",
+          "durationMs": 100,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "stretch3",
+          "durationMs": 95,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "stretch6",
+          "durationMs": 90,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "stretch8",
+          "durationMs": 110,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "stretch7",
+          "durationMs": 100,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "stretch5",
+          "durationMs": 95,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "stretch7",
+          "durationMs": 90,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "stretch8",
+          "durationMs": 135,
+          "anchor": [
+            94,
+            135
+          ]
+        }
+      ]
+    },
+    "knead": {
+      "direction": "Right",
+      "loop": false,
+      "transitions": [
+        "walk",
+        "run",
+        "play",
+        "stretch",
+        "jump",
+        "pounce",
+        "groom",
+        "sit",
+        "watch",
+        "sleepIn",
+        "tail",
+        "knead",
+        "bellyIn",
+        "meow",
+        "party",
+        "annoyed",
+        "rise",
+        "settle",
+        "idle",
+        "affection",
+        "stand"
+      ],
+      "frames": [
+        {
+          "cel": "loaf1",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "knead1",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "loaf2",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "knead2",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "loaf1",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "knead1",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "loaf2",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "knead2",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "loaf1",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "knead1",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "loaf2",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "knead2",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "loaf1",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "knead1",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "loaf2",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "knead2",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "loaf1",
+          "durationMs": 125,
+          "anchor": [
+            94,
+            135
+          ]
+        }
+      ]
+    },
+    "bellyIn": {
+      "direction": "Left",
+      "loop": false,
+      "transitions": [
+        "belly",
+        "wake",
+        "affection",
+        "annoyed",
+        "stand",
+        "idle"
+      ],
+      "frames": [
+        {
+          "cel": "sleep5",
+          "durationMs": 150,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "sleep6",
+          "durationMs": 130,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "belly1",
+          "durationMs": 130,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "belly2",
+          "durationMs": 190,
+          "anchor": [
+            94,
+            135
+          ]
+        }
+      ]
+    },
+    "belly": {
+      "direction": "Left",
+      "loop": true,
+      "transitions": [
+        "wake",
+        "affection",
+        "annoyed",
+        "stand",
+        "idle"
+      ],
+      "frames": [
+        {
+          "cel": "belly2",
+          "durationMs": 2500,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "belly1",
+          "durationMs": 950,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "belly2",
+          "durationMs": 2700,
+          "anchor": [
+            94,
+            135
+          ]
+        }
+      ]
+    },
+    "meow": {
+      "direction": "Right",
+      "loop": false,
+      "transitions": [
+        "walk",
+        "run",
+        "play",
+        "stretch",
+        "jump",
+        "pounce",
+        "groom",
+        "sit",
+        "watch",
+        "sleepIn",
+        "tail",
+        "knead",
+        "bellyIn",
+        "meow",
+        "party",
+        "annoyed",
+        "rise",
+        "settle",
+        "idle",
+        "affection",
+        "stand"
+      ],
+      "frames": [
+        {
+          "cel": "loaf2",
+          "durationMs": 90,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "yawn1",
+          "durationMs": 180,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "loaf3",
+          "durationMs": 95,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "loaf2",
+          "durationMs": 130,
+          "anchor": [
+            94,
+            135
+          ]
+        }
+      ]
+    },
+    "party": {
+      "direction": "Right",
+      "loop": false,
+      "transitions": [
+        "walk",
+        "run",
+        "play",
+        "stretch",
+        "jump",
+        "pounce",
+        "groom",
+        "sit",
+        "watch",
+        "sleepIn",
+        "tail",
+        "knead",
+        "bellyIn",
+        "meow",
+        "party",
+        "annoyed",
+        "rise",
+        "settle",
+        "idle",
+        "affection",
+        "stand"
+      ],
+      "frames": [
+        {
+          "cel": "play1",
+          "durationMs": 130,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "play2",
+          "durationMs": 140,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "play4",
+          "durationMs": 150,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "play5",
+          "durationMs": 150,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "play6",
+          "durationMs": 140,
+          "anchor": [
+            94,
+            135
+          ]
+        },
+        {
+          "cel": "play7",
+          "durationMs": 160,
+          "anchor": [
+            94,
+            135
+          ]
+        }
+      ]
+    }
+  }
+}

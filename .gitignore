@@ -1,0 +1,6 @@
+/dist/
+/out/
+/.vs/
+**/__pycache__/
+*.user
+*.pdb
